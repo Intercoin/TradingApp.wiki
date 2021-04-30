@@ -44,7 +44,7 @@ Orders
 * Binance Smart Chain WalletConnect
 * History of trades for each one
 
-### Buy Token (Intercoin Utility Token?)
+### Buy Fuel (Intercoin Utility Token?)
 * Bulk Discounts
 * We deduct from your balance regularly
 * Pay using this token to 
