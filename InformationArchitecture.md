@@ -2,12 +2,12 @@
 
 ## User Interface
 
-###Intercoin
+### Intercoin
 * Onboarding - connect wallet
 * Enable Notifications - button
 * Explanation and sections
 
-###Contacts
+### Contacts
 * Invite People (earn Intercoin)
 Portfolio
 * Tokens, balances, values, movement, total performance
@@ -16,7 +16,7 @@ Portfolio
 * Charts of each coin
 * History, volume, volatility
 
-###Alerts
+### Alerts
 * Set and manage alerts
 * Enable notifications, email
 Orders
@@ -30,7 +30,7 @@ Orders
 * Trending on our own site, movement
 * Trade / add to portfolio, watchlist
 
-###Trade
+### Trade
 * Market orders (sent to blockchain)
 * Limit orders + speed (presigned)
 * Stop orders + speed (presigned)
@@ -39,15 +39,14 @@ Orders
 
 ***
 
-###Connect
+### Connect
 * Ethereum WalletConnect
 * Binance Smart Chain WalletConnect
 * History of trades for each one
 
-###Buy Token (Intercoin Utility Token?)
+### Buy Token (Intercoin Utility Token?)
 * Bulk Discounts
 * We deduct from your balance regularly
 * Pay using this token to 
 * They cash out on the exchanges, but only to people who have the app
 * Ability to claim the token using Intercoin, subject to vesting
-* 
