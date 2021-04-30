@@ -1,5 +1,3 @@
-# Information Architecture
-
 ## User Interface
 
 ### Intercoin
