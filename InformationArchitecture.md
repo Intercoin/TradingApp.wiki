@@ -19,11 +19,8 @@
 * Trade / add to portfolio, watchlist
 
 ## Trade
-* Market orders (sent to blockchain)
-* Limit orders + speed (presigned)
-* Stop orders + speed (presigned)
-* Max swing in in 40 minutes
-* Private Signal that 20% dumped
+* Asset selector (opens dialog where you select from recent assets, search or paste smart contract 0x address)
+* Trade (swap or schedule based on price, or speed, or private signal that majority of app users bought or sold)
 
 ***
 
