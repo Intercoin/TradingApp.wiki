@@ -27,6 +27,7 @@ On the blockchain, a `TradingOrderFactory` smart contract factory creates instan
 
 Besides `addOrder` and `removeOrder`, `TradingOrderContract` instances have an `executeOrder(orderId)` method, which will attempt to execute the orders (using up some gas) but it may revert if the `condition` evaluated on-chain is now false, or if the UniSwap or PancakeSwap reverts the transaction, such as if not enough gas or output tokens (e.g. exceeded slippage). Orders would include things like:
 
+* `address` owner
 * tokenIn
 * tokenOut
 * amountIn
